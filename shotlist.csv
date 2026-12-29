@@ -1,0 +1,4 @@
+﻿shot,start_frame,end_frame,local_in,local_out,start_tc,end_tc,seconds,project,sequence,preview,contact,action
+SH01,1,240,1,240,00:00:00:00,00:00:09:23,10,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,侧键特写沿铝框拉远。整机升起，镜头圈和按键先退出。
+SH02,241,480,1,240,00:00:10:00,00:00:19:23,10,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,从背面沿拆分轴环绕。后盖、屏幕、导热膜、电芯和主板按序分开。
+SH03,481,720,1,240,00:00:20:00,00:00:29:23,10,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,绕到另一侧，按相反顺序合拢。整机落位，画面停在日食表盘。
