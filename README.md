@@ -24,3 +24,9 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P reopen.p
 ~~~
 
 [分镜表](shotlist.csv)　[核对图数据](Reproduction.csv)　[编辑测试](Edit_test.jpg)　[制作与授权](rights.md)　[第三方清单](third_party.csv)　[逐文件附件](contract_files.csv)
+
+## 免解压浏览
+
+本分支展开了送审版本的源工程、拟音、剪辑和预览。所有展开文件均与固定版本 30eaf1017080606e3e7631773a821d8840402251 的完整还原内容一致。逐帧图使用上面的还原命令取回。
+
+[成片](07_output/Ion_v1.0.mp4)　[独立镜头](01_project/)　[剪辑](05_edit/)　[核对图](08_preview/Checks/)
